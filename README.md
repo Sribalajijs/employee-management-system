@@ -1,5 +1,8 @@
 # Employee Management System 
 
+**Note:** AWS resources (S3, RDS, Elastic Beanstalk) were used for testing and deleted afterward to save cost. Steps are documented for reproducibility.
+
+
 A **Spring Boot application** with CRUD APIs for managing employees, including **resume upload to AWS S3** and data stored in **AWS RDS (MySQL)**. This project demonstrates full-stack Java development with cloud deployment, REST APIs, and automated testing.
 
 ---
